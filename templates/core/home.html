@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}warrant_pro{% endblock title %}
+
+{% block content %}
+<section class="hero">
+    <p class="eyebrow">Backend base</p>
+    <h1>warrant_pro</h1>
+    <p>Proyecto Django inicial listo para desarrollo local y preparado para evolucionar a multiempresa.</p>
+    <ul>
+        <li>Estado: {{ status }}</li>
+        <li>Proyecto: {{ project_name }}</li>
+        <li>Apps: core, empresas, solicitudes, warrants, reportes</li>
+    </ul>
+</section>
+{% endblock content %}
