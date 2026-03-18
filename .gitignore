@@ -23,3 +23,10 @@ db.sqlite3
 # Editors
 .idea/
 .vscode/
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
